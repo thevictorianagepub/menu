@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>The Victorian Age menu</title>
+<meta name="claude:search" content="Menu website for The Victorian Age pub, in Italian. People browse sixteen categories of beers, food, spirits and cocktails with prices, jump between them from a sticky bar, and search by dish or ingredient. Victorian pub look in burgundy, bottle green, parchment and brass, with alternating section colours. Also: restaurant menu, digital menu, carta, QR menu.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Zilla+Slab:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--wine:#561325;--green:#123c32;--deep:#2e0a14;--brass:#d0a850;--bg:light-dark(#f4ead6,#1b1411);--ink:light-dark(#2b1a16,#f1e6d2);--head:light-dark(#561325,#f4ead6);--soft:light-dark(#5e4a40,#c9b9a4);--red:light-dark(#8c1a30,#e8c67c);--line:light-dark(#d9c7a3,#46372c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:52px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,.p{font-family:"Zilla Slab",Rockwell,Georgia,serif;line-height:1.1;margin:0}
+p{margin:0}a{color:inherit}
+.band{padding-inline:max(5vw,16px)}.in{max-width:1180px;margin:auto}
+:focus-visible{outline:3px solid #b98a2c;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--wine);color:#f8eed9;position:relative;padding-block:clamp(18px,3vw,36px)}
+.wall{position:absolute;inset:0;width:100%;height:100%}
+.sign{position:relative;max-width:760px;margin:auto;padding:clamp(28px,5vw,48px) 20px clamp(22px,4vw,36px);text-align:center;background:var(--wine);border:2px solid var(--brass);outline:1px solid var(--brass);outline-offset:-9px}
+.sign img{display:block;width:clamp(150px,26vw,210px);height:auto;margin:0 auto 20px;border-radius:50%;box-shadow:0 0 0 3px var(--wine),0 0 0 5px var(--brass)}
+h1{font-size:clamp(36px,7vw,60px);font-weight:700;line-height:1}
+.sign p{margin-top:12px;font-size:17px}
+.sign hr{width:min(240px,60%);height:5px;margin:22px auto 0;border:solid var(--brass);border-width:1px 0}
+.sign .s{font:700 22px/1.2 "Zilla Slab",Rockwell,serif;margin-top:18px}
+.soc{display:flex;justify-content:center;gap:16px;margin-top:12px}
+.soc a{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--brass);color:var(--deep);transition:background .2s}
+.soc a:hover{background:#f0d490}
+.soc svg{width:27px;height:27px}
+</style>
+<header id="top" class="band">
+  <svg class="wall" aria-hidden="true"><defs><pattern id="w" width="72" height="96" patternUnits="userSpaceOnUse"><g fill="#6d1d32"><path id="m" d="M36 6C44 18 52 22 50 32C49 39 41 40 38 35C40 46 44 50 52 50C46 56 40 58 36 68C32 58 26 56 20 50C28 50 32 46 34 35C31 40 23 39 22 32C20 22 28 18 36 6Z"/><use href="#m" x="-36" y="48"/><use href="#m" x="36" y="48"/><use href="#m" x="-36" y="-48"/><use href="#m" x="36" y="-48"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#w)"/></svg>
+  <div class="sign">
+    <img src="logo.jpg" width="426" height="426" alt="Stemma The Victorian Age pub">
+    <h1>The Victorian Age pub</h1>
+    <p>Servizio al tavolo 10%</p>
+    <hr>
+    <p class="s">Seguici sui social</p>
+    <div class="soc">
+      <a href="https://www.instagram.com/thevictorianagepub" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><rect x="2" y="2" width="20" height="20" rx="5.6"/><circle cx="12" cy="12" r="4.7"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.tiktok.com/@thevictorianage_" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<style>
+#bar{position:sticky;top:0;z-index:5;background:var(--brass);color:var(--deep)}
+#bar .in{display:flex;align-items:center}
+#bar button{flex:none;width:44px;height:52px;margin-left:-10px;border:0;background:none;color:inherit;cursor:pointer}
+#chips{display:flex;overflow-x:auto;scrollbar-width:none}
+#chips::-webkit-scrollbar{display:none}
+#chips a{flex:none;padding:14px 12px 11px;text-decoration:none;font-weight:600;font-size:15px;border-bottom:3px solid transparent}
+#chips a.on{border-color:var(--deep)}
+#find{padding-block:clamp(24px,4vw,44px)}
+.q{position:relative}
+.q input{width:100%;height:56px;padding:0 56px 0 18px;font:500 17px Figtree,system-ui,sans-serif;color:var(--ink);background:light-dark(#fffaf0,#2a1f1a);border:2px solid var(--head);border-radius:6px}
+.q input::-webkit-search-cancel-button{display:none}
+.q button{position:absolute;right:6px;top:6px;width:44px;height:44px;border:0;background:none;color:var(--head);font-size:26px;line-height:1;cursor:pointer}
+#n{margin-top:10px;color:var(--soft)}#n:empty{display:none}
+#idx{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));column-gap:28px;margin-top:20px}
+#idx a{display:flex;align-items:center;min-height:52px;padding:8px 0;border-bottom:1px solid var(--line);font:700 19px/1.1 "Zilla Slab",Rockwell,serif;color:var(--head);text-decoration:none}
+#idx a:hover{color:var(--red)}
+@media(max-width:400px){#idx{grid-template-columns:1fr 1fr;column-gap:18px}#idx a{font-size:18px}}
+</style>
+<div id="bar" class="band"><div class="in">
+  <button id="go" aria-label="Cerca nel menu"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="9.5" cy="9.5" r="6.5"/><path d="M14.5 14.5 20 20"/></svg></button>
+  <nav id="chips" aria-label="Categorie"></nav>
+</div></div>
+<div id="find" class="band"><div class="in">
+  <div class="q"><input id="q" type="search" autocomplete="off" placeholder="Cerca un piatto o un ingrediente" aria-label="Cerca un piatto o un ingrediente"><button id="x" aria-label="Cancella ricerca" hidden>×</button></div>
+  <p id="n" role="status"></p>
+  <nav id="idx" aria-label="Tutte le categorie"></nav>
+</div></div>
+
+<style>
+main section{padding-block:clamp(32px,5vw,60px)}
+.night{background:var(--green);color:var(--ink);--ink:#f4ead6;--head:#fff8e8;--soft:#d6d3bd;--red:#eccb82;--line:#37604f}
+.wine{background:var(--wine);--soft:#e2c9c0;--line:#7d3a4a}
+h2{font-size:clamp(34px,5vw,50px);color:var(--head)}
+.sub{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.sub a{display:flex;align-items:center;min-height:44px;padding:4px 14px;border:1.5px solid var(--head);border-radius:6px;color:var(--head);font-weight:600;text-decoration:none}
+h3{font-size:27px;color:var(--red);margin-top:32px}
+.note{margin-top:8px;max-width:64ch;font-weight:500}
+ul{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));column-gap:clamp(28px,5vw,64px)}
+li{padding:14px 0;border-bottom:1px solid var(--line)}
+.r{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+h4{font-size:20px;color:var(--head)}
+.p{font-size:20px;font-weight:700;color:var(--red);white-space:nowrap}
+.d{margin-top:3px;color:var(--soft);max-width:52ch}
+.v{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:6px}
+.v span{white-space:nowrap}.v .p{margin-left:6px}
+.t{display:inline-block;margin-top:7px;padding:2px 9px;border-radius:4px;background:var(--head);color:var(--bg);font-size:13px;font-weight:600}
+.night .t{color:var(--deep)}
+[hidden]{display:none!important}
+</style>
+<main id="menu"></main>
+
+<style>
+footer{background:var(--deep);color:#f4ead6;padding-block:clamp(32px,5vw,56px)}
+footer .in{display:flex;flex-wrap:wrap;gap:28px 64px}
+footer h2{font-size:28px;color:#fff;margin-bottom:8px}
+footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;margin-right:20px}
+footer .big{font:700 26px "Zilla Slab",serif}
+footer small{flex-basis:100%;font-size:14px;color:#dcc6bd}
+</style>
+<footer class="band"><div class="in">
+  <div><h2>Contatti</h2><a class="big" href="tel:+393929223896">+39 3929223896</a></div>
+  <div><h2>Seguici sui nostri social media</h2><a href="https://www.instagram.com/thevictorianagepub">Instagram</a><a href="https://www.tiktok.com/@thevictorianage_">TikTok</a></div>
+  <small>Servizio al tavolo 10%. Proposta di nuova grafica per il menu di The Victorian Age: non è il sito ufficiale.</small>
+</div></footer>
+
+<script>
+{
+// Una riga per prodotto: nome ~ descrizione ~ prezzo (o formato=prezzo;formato=prezzo) ~ etichetta
+const M=[
+["Birre","birre",[["Birre alla spina","",`
+Bass Scotch Ale 9°~Storica ambrata, delicatamente luppolata. Aroma intenso, persistente, corposo. Accompagnato da note di caramello.~20 cl=3,50;40 cl=6,50
+Franziskaner Weisse Hell 5°~Birra artigianale bianca di frumento dal colore dorato. Naturalmente torbida per la presenza dei lieviti. Frizzante, amarognola e dissetante.~30 cl=4,00;50 cl=7,00
+Guinness 4,2°~La nera d'eccellenza, dal gusto leggermente amaro e dall'aroma di malto tostato. Il sapore è secco, deciso e intenso.~½ Pinta=3,50;Pinta=7,00
+Leffe Bionda 6,6°~Autentica bionda d'abbazia, dal gusto dolce e al contempo leggermente amaro, che si può assaporare in ogni momento della giornata.~33 cl=6,00
+Leffe Rossa 6,6°~Tipica belga dal colore ambrato, schiuma corposa e persistente. Corpo morbido, in cui il malto tostato lascia il posto ad un retrogusto erbaceo.~33 cl=6,00
+Loburg 5,7°~Chiara brillante prodotta con il luppolo più nobile d'Europa (il fiore di Saaz) e con malti selezionati. Gusto delicato e raffinato.~20 cl=3,00;40 cl=6,00
+Rye River Coastal IPA 5,2°~IPA chiara carica di note di agrumi, in particolare di pompelmo rosa. Carattere resinoso e tropicale.~20 cl=3,50;40 cl=7,00
+Spitfire Super Strong 9°~Pregiatissima birra bionda caratterizzata da un gusto fine e morbido, ma contemporaneamente secco e abboccato.~20 cl=3,50;40 cl=7,00`],
+["Birre in bottiglia","",`
+Amaris 50, Germania 5°~IPA bionda chiarissima prodotta ad alta fermentazione.~33 cl=6,50
+Augustus 8, Germania 8°~Weizen Doppelbock ambrata dal gusto dolce e caramellato.~33 cl=7,00
+Bonne Esperance, Belgio 7.8°~Birra di abbazia con note agrumate, leggermente ambrata.~50 cl=13,00
+Corona Extra 4.6°~Chiara, particolarmente dissetante, servita con limone e sale.~33 cl=5,00
+Corona Zero Alcol~L’iconica birra Corona in versione analcolica.~33 cl=5,00~Senza Alcol
+Dulcis 12, Germania 11°~Strong ale ambrato carico, frutta caramellata e miele.~33 cl=7,00
+Hobgoblin, Inghilterra 5.3°~IPA ambrata prodotta con aggiunta di luppoli americani, con aroma tropicale.~50 cl=7,00
+Igea Gluten Free~Colore dorato brillante, altamente digeribile e fresca.~33 cl=6,00~Senza Glutine
+King Goblin Imperial Ruby 6.6°~Ale ambrata con sentori di melassa, caramello e frutta al naso. Al palato, note di caramello e caffè.~50 cl=7,00
+Noctus 100, Germania 10°~Stout nera impenetrabile, al sapore di malto tostato e caffè.~33 cl=7,00
+Riegele Herren Pils 4,7°~Bionda a bassa fermentazione, al palato ha un'amarezza rinfrescante e frizzante.~33 cl=5,00
+Lupulus Tripel 8,5°~Corposa e ben strutturata, con toni erbacei e un lieve sottofondo dolce di biscotto e miele.~33 cl=6,50
+Trooper Robinsons Iron Maiden 5°~Lager rinfrescante con punta di agrumi e caramello, ottima in abbinamento con cibi piccanti e speziati.~50 cl=6,50`]]],
+["Sidri e Sangria","sidri-e-sangria",[["","",`
+Chaplin&Cork Reserve 6,8°~Sidro mediamente secco, con gusto ricco e rotondo.~7,00
+Sangria~Bevanda tipica spagnola.~Calice=5,00;1 L=15,00`]]],
+["Soft Drink","soft-drink",[["","",`
+Acqua~Frizzante | Naturale~1,50
+Acqua Brillante~~3,00
+Bevande BIO~Cedrata | The Limone | The Pesca~3,50
+Coca Zero~~3,00
+Fanta~~3,00
+Gingerbeer Goslings~~4,00
+Jarritos~Bevanda analcolica messicana. Mexi Cola | Fragola | Ananas | Pompelmo | Lime | Mango | Mandarino | Guava~5,00
+Lemon~~½ Pinta=2,50;Pinta=3,50;Schweppes=2,50
+Pepsi Cola~~½ Pinta=2,50;Pinta=3,50
+RedBull~~4,00
+Sprite~~3,00
+Succo di frutta~Ananas | Arancia Rossa | Pera | Pesca | Mirtillo~3,50
+Tonica Fever Tree~Indian | Mediterranea | Light | Pompelmo~4,00`]]],
+["Snack","snack",[["","",`
+Arachidi~~1,00
+Coppiette di suino~~4,00
+Coppetta di olive~~2,50
+Lupini pepe e limone~~2,50
+Taralli Mix~~1,00
+Tocchetti di Chorizo~Salame Iberico Patanegra e funghi in olio~4,00
+Tocchetti di mortadella~Mortadella Iberica e limone~4,00
+Tortillas in salsa cheddar~~4,00`]]],
+["Antipasti","antipasti",[["Stuzzicherie","",`
+Anelli di cipolla~In pastella di birra~5,00
+Arancini mignon~Con friarielli e salsiccia~4,50
+Crocché mignon~Crocché di patate ripieno di mortadella~4,50
+Patate fritte~~Classiche=5,00;Hot Chili=5,00;Lime e Pepe=5,00;Cheese e Bacon=6,50;Wurstel=6,00;Salsiccia e Fiordilatte=7,00
+Pie Dish~Petali di patate mantecate al formaggio, cipolla e bacon croccante~6,00
+Pomodoratine~Doratine (pastella fritta) con pomodoro e fior di latte~4,50`],
+["Fritto Special","",`
+Alette buffalo~Alette di pollo marinate piccanti~6,00
+Crocchette cheese~Crocchette di formaggio caprino, camembert e brie~7,00
+Donuts~Anelli panati di pollo e bacon~6,00
+Double stick chicken~Filetto di pollo marinato in stile mediterraneo~6,00
+Frittatina~Frittatina di pasta ai funghi porcini~6,00
+Gamberi panati~Gamberi panati croccanti~5,00
+Heatball~Polpettine di manzo speziate~5,00
+Involtino Bacon~Involtino di pollo e bacon~6,00`]]],
+["Crosti","crosti",[["","Barchette di patate farcite",`
+Crosti chorizo~Chorizo, cheese cream, paprika e fior di latte~6,00
+Crosti friarielli~Friarielli saltati e fior di latte~6,00
+Crosti frutti di bosco~Frutti di bosco e formaggio erborinato irlandese~6,00
+Crosti pancetta~Pancetta iberica Patanegra, scarole e fior di latte~7,00
+Crosti pomodorini~Pomodorini gialli e rossi e fior di latte~6,00
+Crosti prosciutto~Prosciutto iberico Patanegra, funghi e cheese cream al tartufo~7,00
+Crosti salmone~Salmone affumicato, cheese cream e fior di latte~7,00
+Crosti tonno~Tonno, cipolla e fior di latte~6,00`]]],
+["Focaccine","focaccine",[["","Disponibili senza glutine con un sovrapprezzo di 3,00 €",`
+Focaccia 1~Pomodorini gialli e rossi e fior di latte~9,00
+Focaccia 2~Carpaccio di manzo, rucola, crema alle noci e fior di latte~11,00
+Focaccia 3~Salmone affumicato, formaggio erborinato e fior di latte~12,00
+Focaccia 4~Tonno, paprika piccante, cipolla e fior di latte.~10,00
+Focaccia 5~Prosciutto Patanegra, rucola, pomodorini freschi e fior di latte.~11,00
+Focaccia 6~Prosciutto Patanegra, funghi, crema tartufata e fior di latte.~11,00
+Focaccia 7~Chorizo (salame iberico), paprika piccante e fior di latte.~10,00
+Focaccia 8~Chorizo (salame iberico), friarielli e fior di latte.~11,00
+Focaccia 9~Pancetta iberica, crema alle noci e fior di latte.~11,00
+Focaccia 10~Pancetta iberica, formaggio erborinato, scarole e fior di latte.~12,00
+Focaccia 11~Mortadella iberica, crema alle noci e fior di latte.~12,00
+Focaccia 12~Parmigiana di melanzane, scaglie e fior di latte.~11,00
+Focaccia 13~Parmigiana bianca di melanzane con prosciutto, bacon e fior di latte.~11,00
+Focaccia 14~Focaccia bianca, olio e origano~4,00`]]],
+["Taglieri","taglieri",[["","",`
+Misto di salumi e formaggi~con confetture~1 persona=16,00;2 persone=25,00
+Misto verdure~verdure grigliate, stufate, trifolate~10,00
+Tagliere di formaggi~con confetture~14,00
+Tagliere di salumi~la nostra selezione di salumi~14,00`]]],
+["Insalate","insalate",[["","",`
+Insalata 1~Straccetti di reale di pollo, rucola, insalatina, pomodorini, funghi, salsa cheddar, crostini di pane.~12,00
+Insalata 2~Filetti di salmone affumicato, insalatina, cuor di cipolla, pomodori, olive nere, aceto balsamico, scaglie di formaggio, crostini di pane.~13,00
+Insalata 3~Trancetti di tonno, insalatina, olive nere, pomodorini gialli e rossi, scaglie di formaggio, crostini di pane.~12,00
+Insalata 4~Prosciutto iberico Patanegra, insalatina, carciofino rustico, scaglie di formaggio, fichi piccanti e scorzette di arancia.~13,00
+Insalata 5~Prosciutto iberico Patanegra, scaglie di formaggio, insalatina, funghi, pomodori, crostini di pane.~12,00
+Insalata 6~Carpaccio di manzo, funghi porcini, rucola e scaglie di grana.~14,00`]]],
+["Hot Dog e Panini","hotdog-panini",[["Hot Dog","Accompagnati da una coppetta di patatine fritte",`
+Hot Dog 1~~6,00
+Hot Dog 2~con crauti~7,00
+Hot Dog 3~con insalatina coleslaw~7,00`],
+["Panini Bagel","",`
+Bagel 5~Carpaccio di manzo, rucola, formaggio irlandese erborinato e aceto balsamico~9,00
+Bagel 6~RoastBeef di manzo, olio, limone, fior di latte, funghi e insalatina~10,00
+Bagel 7~Salmone affumicato, cheese cream, rucola e pomodoro~10,00
+Bagel 8~Tonno, insalatina, pomodoro, maionese e fior di latte~8,50`],
+["Victorian Buns","Disponibili senza glutine con un sovrapprezzo di 1,00 €",`
+Panino 9~RoastBeef di manzo, rucola, senape, maionese~9,00
+Panino 10~Chorizo (salame iberico), fior di latte, funghi e insalatina~9,00
+Panino 11~Prosciutto iberico Patanegra, fior di latte e carciofino rustico~9,00
+Panino 12~Prosciutto iberico Patanegra, insalatina, pomodori e fior di latte~9,00
+Panino 13~Pancetta iberica, formaggio al pepe, insalatina e pomodoro~9,00
+Panino 14~Pancetta iberica, melanzane grigliate, rucola, cheese cream e fior di latte~9,00
+Panino 15~Pollo panato, insalatina, pomodori e fior di latte~8,00
+Panino 16~Pollo panato, fior di latte e melanzane grigliate~9,00
+Panino 17~Pollo panato, cheddar e patatine fritte~9,00
+Panino 18~Hamburger di manzo da 200gr, insalatina, pomodoro, patatine e cheddar~10,00
+Panino 19~Hamburger di manzo da 200gr, bacon, fior di latte e cheddar~11,00
+Panino 20~Burger Vegano, pomodori, fiordilatte e insalata~9,00
+Panino 21~Burger Vegano, melanzane grigliate, rucola e pomodori~9,00
+Panino 22~Hamburger di manzo, parmigiana di melanzane, fior di latte, scaglie di grana, pesto di basilico~200 gr=12,00;400 gr=16,00
+Panino 23~Hamburger di manzo, parmigiana bianca di melanzane con prosciutto, crema di noci, fior di latte~200 gr=12,00;400 gr=16,00
+Panino 24~Hamburger di manzo, pancetta iberica, formaggio al pepe verde, pomodorini gialli e rossi, fior di latte~200 gr=12,00;400 gr=16,00
+Panino 25~Hamburger di manzo, insalatina al balsamico, carciofini, crema di noci, pomodorini gialli e rossi~200 gr=11,00;400 gr=15,00
+Panino 26~Hamburger Iberico Gaucho di manzo uruguaiano piccante, chorizo (salame iberico Patanegra), fior di latte, friarielli~200 gr=12,00
+Panino 27~Hamburger di maialino nero, lardo fondente di suino iberico, funghi porcini, crema tartufata~200 gr=13,00
+Panino 28~Hamburger di cinghiale, fior di latte, melanzane grigliate, scaglie di formaggio, rucola~200 gr=12,00
+Panino 29~Hamburger di cinghiale, fior di latte, insalatina mista, confettura di arance~200 gr=11,00
+Panino 30~Hamburger di pollo e formaggio, pancetta iberica, fior di latte, funghi porcini~200 gr=12,00
+Panino 31~Hamburger di pollo e formaggio, mantecatura di tonno al formaggio erborinato irlandese, insalatina, pomodorini gialli e rossi~200 gr=11,00
+Panino 32~Burger vegano, scarole, crema di noci, pomodorini gialli e rossi~11,00
+Panino 33~Burger vegano, funghi porcini, rucola, formaggio erborinato irlandese, fior di latte~12,00
+Panino 34~Hamburger di manzo americano, prosciutto iberico Patanegra, fior di latte, funghi porcini, rucola~200 gr=14,00;400 gr=18,00
+Panino 38~Hamburger Wagyu bovino giapponese, fior di latte, scarole~200 gr=16,00
+Panino 39~Hamburger Wagyu bovino giapponese, fior di latte, rucola, pomodori~200 gr=16,00
+Panino 40~Hamburger di manzo, fior di latte, patate~200 gr=10,00
+Panino 41~Salsiccia di maiale, friarielli e fior di latte~10,00`]]],
+["Hamburger al Piatto","hamburger-al-piatto",[["","Accompagnati da patatine fritte e insalatina coleslaw (cavolo cappuccio e carote in salsa coleslaw). Su richiesta si effettuano variazioni sui contorni.",`
+Cinghiale~Hamburger di cinghiale da 200gr, quasi privo di grassi, dal gusto deciso ed intenso~10,00
+Gaucho Iberico~Hamburger di manzo Uruguaiano da 200gr, dal sapore latino unito a quello della paprika piccante~10,00
+Hamburger bovino~Dal sapore deciso e di grande morbidezza.~200 gr=10,00;400 gr=14,00
+Hamburger di Maialino Nero~Hamburger da 200gr dal sapore deciso e carne succosa~10,00
+Pollo e formaggio~Hamburger da 200gr, magro e nutriente con una ridotta presenza di grassi, reso gustoso grazie al formaggio~10,00
+Veggy Burger~Hamburger di proteina di frumento~9,00~Vegano
+Wagyu Burger Japanese~Hamburger di bovino giapponese da 200gr, carne intensamente marmorizzata: caratteristica che la rende particolarmente tenera e gustosa~15,00`]]],
+["Griglia","griglia",[["","",`
+T-Bone~con patate fritte~25,00
+Entrecote Irlandese~con purè e fagioli neri~24,00
+Entrecote Irlandese~con lardo iberico e friarielli~24,00
+Entrecote Irlandese~con funghi, fior di latte, rucola e olio di oliva~24,00
+Maxi Ribs~di maiale accompagnate da patate fritte~500 gr=15,00
+Misto Carne~entrecote, costine di agnello, salsiccia, arrosticini~40,00
+Arrosticini~di pecora pesaresi~10pz=10,00
+Tagliata di controfiletto irlandese~con aceto balsamico, rucola e scaglie di grana~24,00
+Tagliata di controfiletto irlandese~con funghi porcini e purè tartufato~27,00`]]],
+["Piatti Speciali","piatti-speciali",[["","",`
+Piatto Speciale 1~RoastBeef di manzo, purè, verdure grigliate e salsa gravy~16,00
+Piatto Speciale 2~Parmigiana rossa di melanzane, purè, crostini al tartufo e scarole~11,00~Vegetariano
+Piatto Speciale 3~Bistecca reale di pollo con granelli di pepe e insalatina verde~11,00
+Piatto Speciale 4~Pollo panato, insalatina, pomodoro, patatine~9,00
+Piatto Speciale 5~Stinco di maiale alla birra, purè di patate, scarole, crosti di pane tartufato~18,00
+Piatto Speciale 7~Stracotto di manzo irlandese a cubetti con salsa alla Guinness con crostini di pane~15,00
+Piatto Speciale 8~Doppio Wurstel con crauti, pomodori e patate fritte~12,00
+Piatto Speciale 9~Costine di agnello al burro con purè di patate e funghi porcini~15,00
+Piatto Speciale 10~Fagioli neri piccanti e manzo con crostini di pane~12,00
+Piatto Speciale 11~Salsiccia di maiale con parmigiana rossa di melanzane~11,00`]]],
+["Sweet Age","sweet-age",[["","",`
+Brownie Bites~Crema al cioccolato, panna e granella croccante~6,00
+Carrot cake~con carote e cioccolato bianco~7,00
+Cheese cake~Frutti di bosco | Caramello | Cioccolato | Nutella | Pistacchio~6,00
+Frittelline~Nutella | Pistacchio~6,00
+Pancakes~Panna, frutti di bosco e sciroppo d'acero | Nutella~6,00
+Sette veli~Pan di spagna al cioccolato e cioccolato bianco fuso~6,00
+Tiramisù~Pan di spagna inzuppato nel caffè, ricoperto di crema al mascarpone~6,00~Senza Glutine
+Torta Oreo~Semifreddo con crema al latte e biscotto Oreo~7,00
+Torta Reese's~Semifreddo al cioccolato, burro d'arachidi e Reese's originale~7,00
+Torta Snickers~Semifreddo con strati di cioccolato e caramello~7,00
+Tortino cuore caldo~Fondente~6,00`]]],
+["Liquori e Distillati","liquori-distillati",[["Liquori & Fine Pasto","",`
+Amaretto di Saronno~~5,00
+Amaro del Capo~~4,00
+Assenzio~~5,00
+Baileys~~5,00
+Cherry~~5,00
+Chupito~~3,00
+Don Carlo~~5,00
+Jefferson~~6,00
+Jegermeister~~4,00
+Fernet Branca~~4,00
+Meloncello~~4,00
+Montenegro~~4,00
+Licor 43~~6,00
+Limoncello~~4,00
+Liquirizia~~4,00
+Passito~~5,00
+Porto Rosso~~5,00
+Ramazzotti~~4,00
+Sambuca Molinari~~4,00
+Unicum~~4,00`],
+["Gin","",`
+Alkkemist, Spagna~Fresco e bilanciato, che ricorda il Mediterraneo~12,00
+Amuerte, Belgio~Distillato con vere foglie di coca provenienti dal Perù~Nero=12,00;Bianco=12,00;Blu=12,00
+Arte~Un gin raffinato e dal sapore unico ottenuto da 13 botanicals selezionati~10,00
+Bombay Sapphire, Inghilterra~Dieci ingredienti arricchiscono l'aroma di questo liquore unico~6,00
+Bootlegger, USA~Aroma di ginepro, limone, coriandolo, arancia~8,00
+Bulldog, Inghilterra~Mix esotico di 12 spezie di otto paesi, un sapore unico e armonico~8,00
+Elderflower, Paesi Bassi~Un liquore delicato e dolce, con abbondante aroma floreale~8,00
+Engine, Italia~Alcol di grano, acqua sorgiva, rosa damascena e note balsamiche del ginepro~10,00
+Gil, Italia~Ginepro e limoni IGP sono le botaniche principali~8,00
+Hendrick's, Scozia~Prodotto artigianalmente in minuscoli lotti, divinamente morbido e rinfrescante~9,00
+Malfy, Italia~Prodotto con agrumi italiani~Pompelmo rosa=7,00;Arancia rossa=7,00;Limone=7,00
+Mare, Spagna~Basilico italiano, timo greco, rosmarino turco, agrumi spagnoli~8,00
+Mare Capri, Spagna~Aroma di limoni e bergamotto della penisola sorrentina~10,00
+Martin Millers~Con note floreali e citro al palato~8,00
+Monkey 47, Germania~Mix di 47 ingredienti, impareggiabile sapore, uno dei migliori gin al mondo~10,00
+N°3 London Dry, Inghilterra~Aromi freschi di pompelmo e arancia ed un profumo di cardamomo~9,00
+Nordes~Ottenuto dalla distillazione di vino Albarino con infusione di spezie tipiche della Galazia~8,00
+Panarea~Sapore agrodolce di pompelmi e limoni e note di basilico al palato~8,00
+Pickney Bend, USA~Finissimo liquore, numerosi livelli di sapori e aromi~8,00
+Plymouth~Miscela 7 botaniche selezionate, versatile, sottile e morbido~9,00
+Portofino~Dai profumi di rosmarino selvatico e lavanda alle note dolci e delicate di maggiorana e salvia~10,00
+Roku, Giappone~Il gusto tradizionale del gin, contraddistinto da sentori di fiori e spezie~8,00
+Roundhouse Imperial, USA~Gin rarissimo invecchiato in botti di rovere per almeno 10 mesi~9,00
+Sabatini, Italia~Gin delle botaniche toscane e dell'esperienza della distillazione londinese~9,00
+Tanqueray, Inghilterra~Ginepro, coriandolo e radici di angelica~6,00
+Tanqueray N° Ten, Inghilterra~Delicato, con sentori agrumati~10,00
+Tanqueray Zero, Inghilterra~Tutto il gusto di Tanqueray, ma senza alcol~6,00~Senza Alcol`],
+["Vodka","",`
+Absolut, Svezia~Con delicate note di frutta secca, caramello e vaniglia~6,00
+Beluga, Russia~Prodotta in siberia utilizzando esclusivamente orzo~8,00
+Belvedere, Polonia~Super premium vodka prima nel mondo~8,00
+Belvedere Unfiltered, Polonia~Corposa e di grande morbidezza~10,00
+Grey Goose, Francia~Filtrata attraverso i calcari di Champagne~8,00
+Smirnoff, Russia~~6,00`],
+["Cognac e Brandy","",`
+Cardenal Mendoza, Spagna~Dolce brandy spagnolo Gran Reserva~7,00
+Cardenal Mendoza Angelus, Spagna~Elegante brandy a base di Cardenal Mendoza arricchito da arance macerate~7,00
+Cognac alle pere, Francia~Cognac invecchiato con aroma naturale di pere e sciroppo di zucchero~8,00
+Janneau XO Royal, Francia~Blend di armagnac di notevolissimo pregio e qualità invecchiati fino a 15 anni~15,00
+Martell, Francia~Cognac originale dal carattere leggero e floreale~7,00
+Martell VSOP, Francia~Cognac finissimo, classico, dai sentori eleganti e raffinati~10,00
+Remy Martin, Francia~Gusto inconfondibile, ambrato, sapore di albicocca secca e noce moscata~9,00
+Courvaisier~~7,00`],
+["Rum","",`
+Appleton Estate~Corposo di media dolcezza, miscela dorata di 15 rum invecchiati~10,00
+Bundaberg~Ambrato e aromatico, gradazione alcolica molto maggiore, una versione overproof~9,00
+Capitan General~Invecchiato in botti di quercia che conferiscono il forte colore ambrato~8,00
+Damoiseau~Aromi di frutta secca, agrumi e spezie.~9,00
+Diplomatico XO~~9,00
+Don Papa~Sentori di vaniglia, miele e frutta candita~9,00
+Don Papa Baroko~All'olfatto risulta leggero e fruttato, gusto morbido e rotondo.~9,00
+El Dorado~~8,00
+Havana 7~Aroma di tabacco, dolcezza della frutta tropicale, melasse, spezie e vaniglia~6,00
+Kraken~Cannella, vaniglia e noce moscata con un finale speziato e persistente.~8,00
+Legendario~Acqua demineralizzata e uva passa macerata gli conferiscono un sapore genuino~6,00
+Mombacho~Esplosione di profumi, corpo delicato, miele, cacao e caffè tostato~9,00
+Montebello~Rum bianco profumato, aroma di canna da zucchero fresca~8,00
+Saint James~Invecchiato in botti di rovere che ne affinano i sapori e i profumi~7,00
+Zacapa 23~Rum agricolo, metodo solera, invecchiato in botti di bourbon, sherry e porto~10,00
+Barcelo Imperial~~8,00`],
+["Whisky","",`
+Ardebeg~~15,00
+Bowmore~~8,00
+Bulleit~~8,00
+Dalmore 12 anni~~10,00
+Drambuie~~6,00
+Four Roses~~6,00
+Glenlivet~~8,00
+Highland Park~~10,00
+Jack Daniels~~Classico=6,00;Miele=6,00;Cannella=6,00
+Jack Gentleman~~8,00
+Jameson~~6,00
+Jhonnie Walker Black Label~~8,00
+Jim Beam~~6,00
+Kamiki~~12,00
+Lagavullin~~12,00
+Laphroaig~~8,00
+Macallan~~13,00
+Nikka~~9,00
+Oban~~12,00
+Talisker~~10,00
+Wild Turkey~~6,00`],
+["Grappe","",`
+Amarone~~8,00
+Barolo~~8,00
+Carlos 1 XO~~8,00
+Gewurztraminer Roner~~8,00
+Poli~~Bianca=5,00;Barrique=5,00
+Sibona Cherry~~7,00
+Sibona Whisky~~7,00`]]],
+["Drink alcolici e analcolici","drink",[["Drink Alcolici","",`
+Americano~campari, martini rosso, soda~6,00
+Aviation~gin, maraschino~6,00
+B52~baileys, kahlua, gran marnier~6,00
+Bacardi~bacardi bianco, succo di limone, granatina~6,00
+Barracuda~rum scuro, galliano, prosecco, succo di limone, succo d’ananas~6,00
+Bellini~prosecco, cranberry~6,00
+Between The Sheets~brandy, rum bianco, triple sec, succo di limone~6,00
+Black Russian~vodka, kahlua~6,00
+Boulevardier~campari, martini rosso, whisky~6,00
+Brumble~gin, granatina, succo di limone, zucchero liquido~6,00
+Caipirinha~chachaca, lime, zucchero di canna~6,00
+Casino~gin, maraschino, angostura, succo di limone~6,00
+Champagne Cocktail~prosecco, brandy~6,00
+Cosmopolitan~vodka, contreau, succo di limone, cranberry~6,00
+Cubalibre~lime, zucchero di canna, rum chiaro, coca cola~6,00
+Daiquiri~rum bianco, succo di limone, zucchero liquido~6,00
+Dry Martini~gin, succo di limone, zucchero liquido~6,00
+French 75~prosecco, gin, succo di limone, zucchero liquido~6,00
+French Connection~cognac, amaretto~6,00
+French Martini~vodka, succo d’ananas, granatina~6,00
+Gin Fizz~gin, succo di limone, zucchero liquido, soda~6,00
+God Father~whisky, amaretto~6,00
+God Mother~whisky, vodka~6,00
+Harvey Wallbanger~rum bianco, maraschino, succo di lime, succo di pompelmo~6,00
+Hemingway Special~rum bianco, maraschino, succo di lime, succo di pompelmo~6,00
+Horse's Nek~brandy, ginger ale, angostura~6,00
+Kir~vino bianco, crema di cassis~6,00
+Long Island Iced Tea~vodka, tequila, rum bianco, triple sec, gin, succo di lime, zucchero liquido, coca cola~6,00
+Manthattan~whisky, martini rosso, angostura~6,00
+Mary Pickford~rum bianco, maraschinbo, succo d'ananas, angostura~6,00
+Midori Sour~midori, zucchero liquido, succo di limone~6,00
+Monkey Gland~gin, succo d'arancia, assenzio, granatina~6,00
+Negroni~campari, martini rosso, gin~6,00
+Negroni Sbagliato~campari, martini rosso, prosecco~6,00
+Lemon drop martini~vodka, triple sec, succo di lime~6,00
+Mai-Tai~rum bianco, rum scuro, latte di mandorla, orange curacao, succo di lime~6,00
+Margarita~tequila, triple sec, succo di lime~6,00
+Mimosa~prosecco, succo d’arancia~6,00
+Mint Julep~whisky, sciroppo di menta, foglie di mente, zucchero di canna bianco~6,00
+Mojito~rum bianco, succo di limone, zucchero liquido, foglioline di menta, soda~6,00
+Moscow Mule~vodka, succo di limone, ginger beer, zenzero~6,00
+Old Fashioned~whisky, zolletta di zucchero, angostura~6,00
+Paradise~gin, apricot brandy, succo d'arancia~6,00
+Planter's Planch~rum scuro, succo d'arancia, succo d'ananas, succo di limone, zucchero liquido, granatina, angostura~6,00
+Pina Colada~rum chiaro, batida, malibu, succo d’ananas~6,00
+Ramos Fizz~gin, succo di limone, sciroppo di zucchero, soda~6,00
+Rose~martini dry, brandy alla ciliegia, kirsh~6,00
+Rusty Nail~whisky, drambuie~6,00
+Sazerac~whisky, assenzio, zolletta di zucchero, Peychaud's Bitter~6,00
+Screwdriver~vodka, succo d'arancia~6,00
+Sidecar~brandy, triple sec, succo di limone~6,00
+Sea Breeze~vodka, succo di mirtillo, succo di pompelmo~6,00
+Sex on the beach~vodka, vodka pesca, succo d’arancia, cranberry~6,00
+Spritz~prosecco, aperol, soda~6,00
+Tequila Sunrise~tequila, succo di arancia, granatina~6,00
+Tuxedo~gin, martini dry, maraschino, assenzio, angostura~6,00
+Whisky Sour~whisky, succo di limone, zucchero liquido~6,00
+White Lady~gin, triple sec, succo di limone~6,00`],
+["Drink Analcolici","",`
+Fiji~succo di pompelmo, succo d'arancia, granatina~5,00
+Florida~succo di pompelmo, succo d'arancia, succo di limone, sciroppo di zucchero, soda e foglioline di menta~5,00
+Sunrise~succo d'arancia, lemon, granatina~5,00
+Shirley Temple~cedrata, granatina, soda~5,00
+Tahiti~succo d'ananas, succo d'arancia, succo di limone, sciroppo di fragola~5,00`]]]
+];
+const $=i=>document.getElementById(i);
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/’/g,"'");
+const eur=p=>`<span class="p">${p} €</span>`;
+const item=(l,ctx)=>{
+  const [n,d,p,t]=l.split('~'),multi=p.includes('=');
+  return `<li data-s="${esc(norm([n,d,t||'',p,ctx].join(' ')))}"><div class="r"><h4>${esc(n)}</h4>${multi?'':eur(p)}</div>${d?`<p class="d">${esc(d)}</p>`:''}${multi?`<div class="v">${p.split(';').map(v=>{const [a,b]=v.split('=');return `<span>${esc(a)}${eur(b)}</span>`}).join('')}</div>`:''}${t?`<span class="t">${t}</span>`:''}</li>`;
+};
+const tone=[' night','',' night wine',''];
+$('menu').innerHTML=M.map(([c,id,gs],k)=>`<section id="${id}" class="band${tone[k%4]}"><div class="in"><h2>${esc(c)}</h2>${gs.length>1?`<nav class="sub" aria-label="${esc(c)}">${gs.map((g,i)=>`<a href="#${id}-${i+1}">${esc(g[0])}</a>`).join('')}</nav>`:''}${gs.map(([h,note,rows],i)=>`<div class="g" id="${id}-${i+1}">${h?`<h3>${esc(h)}</h3>`:''}${note?`<p class="note">${esc(note)}</p>`:''}<ul>${rows.trim().split('\n').map(l=>item(l,c+' '+h+' '+note)).join('')}</ul></div>`).join('')}</div></section>`).join('');
+const links=M.map(([c,id])=>`<a href="#${id}">${esc(c)}</a>`).join('');
+$('chips').innerHTML=links;$('idx').innerHTML=links;
+
+// Ricerca
+const q=$('q'),lis=[...document.querySelectorAll('#menu li')];
+const search=()=>{
+  const w=norm(q.value).split(/\s+/).filter(Boolean);let k=0;
+  for(const l of lis){const ok=w.every(x=>l.dataset.s.includes(x));l.hidden=!ok;k+=ok}
+  for(const g of document.querySelectorAll('.g,#menu section'))g.hidden=!g.querySelector('li:not([hidden])');
+  for(const s of document.querySelectorAll('.sub'))s.hidden=!!w.length;
+  $('idx').hidden=!!w.length;$('x').hidden=!q.value;
+  $('n').textContent=w.length?(k===0?'Nessun risultato. Prova con un altro ingrediente.':k===1?'1 risultato':k+' risultati'):'';
+};
+const clear=()=>{q.value='';search()};
+q.addEventListener('input',()=>{search();window.claude?.hot?.snapshot?.(()=>({q:q.value}))});
+q.addEventListener('keydown',e=>{if(e.key==='Enter')q.blur()});
+$('x').addEventListener('click',()=>{clear();q.focus()});
+$('go').addEventListener('click',()=>{q.focus({preventScroll:true});$('find').scrollIntoView()});
+$('chips').addEventListener('click',()=>q.value&&clear());
+const start=d=>{if(d?.q){q.value=d.q;search()}};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+
+// Categoria attiva
+const chips=$('chips'),secs=[...document.querySelectorAll('#menu section')];let cur;
+const spy=()=>{
+  let a='';for(const s of secs)if(!s.hidden&&s.getBoundingClientRect().top<140)a=s.id;
+  if(a===cur)return;cur=a;
+  for(const c of chips.children){const on=c.hash==='#'+a;c.classList.toggle('on',on);if(on){c.setAttribute('aria-current','true');chips.scrollTo({left:c.offsetLeft-chips.offsetLeft-60})}else c.removeAttribute('aria-current')}
+};
+addEventListener('scroll',()=>requestAnimationFrame(spy),{passive:true});spy();
+if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+</script>
+</body>
+</html>
